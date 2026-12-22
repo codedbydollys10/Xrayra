@@ -1,0 +1,37 @@
+{
+    "name": "Xrayra",
+    "short_name": "Xrayra",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#E9EDE5",
+    "theme_color": "#647A68",
+    "description": "AI-powered chest radiograph analysis workspace",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/xrayra.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/xrayra.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/xrayra.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/xrayra.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ]
+}

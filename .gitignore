@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+.venv310/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Model/data files
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+dataset/
+data/
+experiments/
+runs/
+outputs/
+*.csv
+*.jsonl
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.apk
+*.aab
+*.ipa
+
+# Android/Gradle
+.gradle/
+local.properties
+**/local.properties
+android/.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Mobile credentials/signing
+**/google-services.json
+**/GoogleService-Info.plist
+**/key.properties
+*.jks
+*.keystore
+/backend/cvt2distilgpt2/
+**/.env*

@@ -1,0 +1,31 @@
+name: xrayra
+description: "Xrayra Flutter frontend for AI-assisted chest X-ray report generation."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.4
+  path_provider: ^2.1.2
+  shared_preferences: ^2.5.5
+  pdf: ^3.10.7
+  printing: ^5.11.0
+  http: ^1.2.0
+  http_parser: ^4.0.2
+  crypto: ^3.0.6
+  image: ^4.2.0
+
+  material_ui: ^1.14.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

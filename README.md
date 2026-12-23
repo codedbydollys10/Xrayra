@@ -437,13 +437,11 @@ Generated reports and visual heatmaps may contain errors and require validation 
 
 ---
 
-<div align="center">
-
 ### XRAYRA
 
 **Making Medical Imaging More Explainable Through AI.**
 
-Built with Python · Flutter · PyTorch
+
 
 <br/>
 

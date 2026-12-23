@@ -441,8 +441,4 @@ Generated reports and visual heatmaps may contain errors and require validation 
 
 
 
-<br/>
 
-*An academic exploration of computer vision, natural language generation, and explainable AI.*
-
-</div>

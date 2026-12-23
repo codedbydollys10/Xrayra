@@ -437,9 +437,7 @@ Generated reports and visual heatmaps may contain errors and require validation 
 
 ---
 
-### XRAYRA
 
-**Making Medical Imaging More Explainable Through AI.**
 
 
 
